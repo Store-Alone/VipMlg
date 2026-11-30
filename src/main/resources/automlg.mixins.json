@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.automlg.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

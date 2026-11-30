@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "automlg",
+  "version": "1.6.0",
+  "name": "Auto MLG",
+  "environment": "client",
+  "mixins": ["automlg.mixins.json"],
+  "entrypoints": { "client": ["com.example.automlg.AutoMlg"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*" }
+}
